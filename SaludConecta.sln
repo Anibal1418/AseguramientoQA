@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SaludConecta", "SaludConecta.csproj", "{F49C6203-6756-55EF-6F23-4B0D5FD2FE5C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SaludConecta.Tests", "SaludConecta.Tests\SaludConecta.Tests.csproj", "{F8AB9910-CB98-B087-6039-BE3D213758B1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F49C6203-6756-55EF-6F23-4B0D5FD2FE5C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F49C6203-6756-55EF-6F23-4B0D5FD2FE5C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F49C6203-6756-55EF-6F23-4B0D5FD2FE5C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F49C6203-6756-55EF-6F23-4B0D5FD2FE5C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F8AB9910-CB98-B087-6039-BE3D213758B1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F8AB9910-CB98-B087-6039-BE3D213758B1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F8AB9910-CB98-B087-6039-BE3D213758B1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F8AB9910-CB98-B087-6039-BE3D213758B1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CCBB9351-1D0A-4E80-BE5F-66873DC7B9ED}
+	EndGlobalSection
+EndGlobal
